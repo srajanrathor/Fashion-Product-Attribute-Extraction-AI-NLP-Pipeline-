@@ -1,0 +1,164 @@
+{
+  "per_attribute": {
+    "category": {
+      "accuracy": 0.6667,
+      "f1_macro": 0.6764
+    },
+    "silhouette": {
+      "accuracy": 0.7222,
+      "f1_macro": 0.5595
+    },
+    "fabric": {
+      "accuracy": 0.7778,
+      "f1_macro": 0.7762
+    },
+    "neckline": {
+      "accuracy": 0.8333,
+      "f1_macro": 0.7316
+    },
+    "sleeve": {
+      "accuracy": 1.0,
+      "f1_macro": 1.0
+    },
+    "length": {
+      "accuracy": 0.6111,
+      "f1_macro": 0.6076
+    },
+    "embellishment": {
+      "accuracy": 0.5,
+      "f1_macro": 0.5489
+    },
+    "color": {
+      "accuracy": 0.5,
+      "f1_macro": 0.4019
+    }
+  },
+  "failure_examples": {
+    "category": [
+      {
+        "description": "This Bodycon Tunic comes in Navy Blue Rayon, styled with round neck, sleeveless, and sequins. Maxi Length.",
+        "true": "Tunic",
+        "predicted": "Dress"
+      },
+      {
+        "description": "Women's Yellow Georgette halter neck puff sleeve Tunic featuring mirror work, Anarkali silhouette, Ankle Length.",
+        "true": "Tunic",
+        "predicted": "Gown"
+      },
+      {
+        "description": "Elegant Black Cotton Kurti with embroidery, v-neck, sleeveless, Bodycon fit, Maxi Length.",
+        "true": "Kurti",
+        "predicted": "Dress"
+      }
+    ],
+    "silhouette": [
+      {
+        "description": "This Flared Dress comes in Maroon Cotton, styled with v-neck, full sleeve, and sequins. Calf Length.",
+        "true": "Flared",
+        "predicted": "Anarkali"
+      },
+      {
+        "description": "Red Kurti in Chiffon fabric with a boat neck, puff sleeve, plain work, cut in an Anarkali silhouette, Mini Length.",
+        "true": "Anarkali",
+        "predicted": "Empire"
+      },
+      {
+        "description": "Elegant Black Cotton Kurti with embroidery, v-neck, sleeveless, Bodycon fit, Maxi Length.",
+        "true": "Bodycon",
+        "predicted": "Straight"
+      }
+    ],
+    "fabric": [
+      {
+        "description": "This Flared Dress comes in Maroon Cotton, styled with v-neck, full sleeve, and sequins. Calf Length.",
+        "true": "Cotton",
+        "predicted": "Rayon"
+      },
+      {
+        "description": "This Bodycon Tunic comes in Navy Blue Rayon, styled with round neck, sleeveless, and sequins. Maxi Length.",
+        "true": "Rayon",
+        "predicted": "Georgette"
+      },
+      {
+        "description": "This Empire Kurti comes in Green Chiffon, styled with boat neck, sleeveless, and printed. Knee Length.",
+        "true": "Chiffon",
+        "predicted": "Silk"
+      }
+    ],
+    "neckline": [
+      {
+        "description": "This Flared Dress comes in Maroon Cotton, styled with v-neck, full sleeve, and sequins. Calf Length.",
+        "true": "V-Neck",
+        "predicted": "Boat Neck"
+      },
+      {
+        "description": "Elegant Pink Rayon Gown with mirror work, round neck, full sleeve, A-line fit, Maxi Length.",
+        "true": "Round Neck",
+        "predicted": "V-Neck"
+      },
+      {
+        "description": "Elegant Black Cotton Kurti with embroidery, v-neck, sleeveless, Bodycon fit, Maxi Length.",
+        "true": "V-Neck",
+        "predicted": "Sweetheart Neck"
+      }
+    ],
+    "sleeve": [],
+    "length": [
+      {
+        "description": "This Bodycon Gown comes in Black Velvet, styled with sweetheart neck, three-quarter sleeve, and lace detailing. Ankle Length.",
+        "true": "Ankle Length",
+        "predicted": "Calf Length"
+      },
+      {
+        "description": "Elegant Green Silk Kurti with lace detailing, boat neck, three-quarter sleeve, Bodycon fit, Ankle Length.",
+        "true": "Ankle Length",
+        "predicted": "Knee Length"
+      },
+      {
+        "description": "This Bodycon Tunic comes in Navy Blue Rayon, styled with round neck, sleeveless, and sequins. Maxi Length.",
+        "true": "Maxi Length",
+        "predicted": "Calf Length"
+      }
+    ],
+    "embellishment": [
+      {
+        "description": "This Flared Dress comes in Maroon Cotton, styled with v-neck, full sleeve, and sequins. Calf Length.",
+        "true": "Sequins",
+        "predicted": "Printed"
+      },
+      {
+        "description": "This Bodycon Gown comes in Black Velvet, styled with sweetheart neck, three-quarter sleeve, and lace detailing. Ankle Length.",
+        "true": "Lace Detailing",
+        "predicted": "Embroidery"
+      },
+      {
+        "description": "Navy Blue Tunic in Silk fabric with a boat neck, sleeveless, embroidery work, cut in an Bodycon silhouette, Mini Length.",
+        "true": "Embroidery",
+        "predicted": "Sequins"
+      }
+    ],
+    "color": [
+      {
+        "description": "This Flared Dress comes in Maroon Cotton, styled with v-neck, full sleeve, and sequins. Calf Length.",
+        "true": "Maroon",
+        "predicted": "Beige"
+      },
+      {
+        "description": "Navy Blue Tunic in Silk fabric with a boat neck, sleeveless, embroidery work, cut in an Bodycon silhouette, Mini Length.",
+        "true": "Navy Blue",
+        "predicted": "Green"
+      },
+      {
+        "description": "Red Kurti in Chiffon fabric with a boat neck, puff sleeve, plain work, cut in an Anarkali silhouette, Mini Length.",
+        "true": "Red",
+        "predicted": "Maroon"
+      }
+    ]
+  },
+  "overall": {
+    "average_accuracy": 0.7014,
+    "average_macro_f1": 0.6628,
+    "n_train": 72,
+    "n_test": 18
+  }
+}
